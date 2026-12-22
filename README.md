@@ -1,12 +1,24 @@
-# Arrow Block : versions Android
+<div align="center">
 
-Un casse-tête en 3D : chaque bloc part dans le sens de sa flèche, si la voie est libre. 18 mondes, un défi par jour et un mode infini.
+<img src="icone.png" width="96" alt="">
+
+# Arrow Block
+
+**Un puzzle 3D : fais sortir les cubes fléchés dans le bon ordre.**
+
+[![Version](https://img.shields.io/github/v/release/aravenad/arrow-block-releases?label=version&color=e5483d)](https://github.com/aravenad/arrow-block-releases/releases/latest)
+![Android 7+](https://img.shields.io/badge/Android-7%2B-3ddc84?logo=android&logoColor=white)
+[![Licence](https://img.shields.io/badge/licence-tous_droits_r%C3%A9serv%C3%A9s-1b2340)](LICENSES.txt)
+
+[Télécharger](https://github.com/aravenad/arrow-block-releases/releases/latest) · [Essayer la démo](https://damien-aravena.fr/projects/arrow-block/#demo)
+
+<img src="apercu.webp" alt="Accueil, deux niveaux et boutique">
+
+</div>
 
 ## Installer
 
-1. Télécharger le fichier `.apk` de la [dernière version](https://github.com/aravenad/arrow-block-releases/releases/latest) sur le téléphone (Android 7 ou plus récent).
+1. Télécharger le fichier `.apk` de la [dernière version](https://github.com/aravenad/arrow-block-releases/releases/latest) sur le téléphone.
 2. L'ouvrir et autoriser l'installation si Android le demande.
 
-Ensuite, le jeu cherche lui-même les nouvelles versions au lancement et propose de les installer. La progression est conservée.
-
-Ce dépôt ne contient que les versions publiées.
+Le jeu propose ensuite lui-même les nouvelles versions. La progression est conservée.
